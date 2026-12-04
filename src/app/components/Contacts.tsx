@@ -54,7 +54,7 @@ export default function Contact() {
         <p>© 2026. Desenvolvido com Next.js.</p>
         <div className="flex items-center gap-4 mt-4 md:mt-0">
           
-          <Link href="https://linkedin.com/in/seulinkedin" target="_blank" className="hover:text-amber-400 transition-colors">
+          <Link href="https://www.linkedin.com/in/samuel-barros-846006360/" target="_blank" className="hover:text-amber-400 transition-colors">
             LinkedIn
           </Link>
         </div>
