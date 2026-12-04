@@ -28,7 +28,7 @@ export default function About() {
           <h2 className="text-3xl md:text-4xl font-bold text-neutral-200 mb-6">
             Engenharia por trás da interface.
           </h2>
-          <div className="space-y-4 text-neutral-400 text-lg leading-relaxed">
+          <div className="space-y-4 text-neutral-100 text-lg leading-relaxed">
             <p>
               Desenvolvedor de produtos digitais com base na Bahia. Como estudante de Engenharia de Software, concilio o rigor acadêmico de estruturas de dados com a aplicação prática na criação de plataformas reais.
             </p>
@@ -67,12 +67,12 @@ export default function About() {
           ))}
           
           {/* Card de Destaque Fechando o Grid */}
-          <div className="col-span-1 sm:col-span-2 p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-between mt-2">
+          <div className="col-span-1 sm:col-span-2 p-6 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-between mt-2">
             <div>
-              <span className="block text-emerald-400 font-semibold mb-1">Evolução Contínua</span>
+              <span className="block text-amber-400 font-semibold mb-1">Evolução Contínua</span>
               <span className="text-sm text-neutral-400">Sempre integrando novas tecnologias e métricas de conversão.</span>
             </div>
-            <Database className="text-emerald-500/50 hidden sm:block" size={40} />
+            <Database className="text-amber-500/50 hidden sm:block" size={40} />
           </div>
         </motion.div>
 

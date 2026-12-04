@@ -10,7 +10,7 @@ const notes = [
     title: "IA além do Prompt: Estruturando o QuizDev",
     excerpt: "Como utilizei modelos de linguagem para transformar materiais brutos em objetos JSON tipados, garantindo a integridade dos quizzes e flashcards.",
     tag: "Inteligência Artificial",
-    icon: <Cpu size={20} className="text-emerald-400" />
+    icon: <Cpu size={20} className="text-amber-400" />
   },
   {
     slug: "engenharia-de-negocios",
@@ -29,11 +29,11 @@ export default function Notes() {
           <h2 className="text-3xl md:text-4xl font-bold text-neutral-200 mb-4">
             Engineering Notes
           </h2>
-          <p className="text-neutral-400 text-lg max-w-xl">
+          <p className="text-neutral-100 text-lg max-w-xl">
             Reflexões curtas sobre desafios técnicos, arquitetura de software e a construção de produtos digitais.
           </p>
         </div>
-        <div className="flex items-center gap-2 text-emerald-400 font-medium">
+        <div className="flex items-center gap-2 text-amber-400 font-medium">
           <BookText size={20} />
           <span>Micro-blog técnico</span>
         </div>
@@ -56,11 +56,11 @@ export default function Notes() {
                   </div>
                   <div>
                     <div className="flex items-center gap-3 mb-2">
-                      <span className="text-xs font-bold uppercase tracking-widest text-emerald-500/80">
+                      <span className="text-xs font-bold uppercase tracking-widest text-amber-500/80">
                         {note.tag}
                       </span>
                     </div>
-                    <h3 className="text-xl font-bold text-neutral-200 group-hover:text-emerald-400 transition-colors mb-2">
+                    <h3 className="text-xl font-bold text-neutral-200 group-hover:text-amber-400 transition-colors mb-2">
                       {note.title}
                     </h3>
                     <p className="text-neutral-400 text-sm leading-relaxed text-justify max-w-3xl">
@@ -69,7 +69,7 @@ export default function Notes() {
                   </div>
                 </div>
                 <div className="hidden md:block">
-                  <ChevronRight className="text-neutral-700 group-hover:text-emerald-400 group-hover:translate-x-1 transition-all" />
+                  <ChevronRight className="text-neutral-700 group-hover:text-amber-400 group-hover:translate-x-1 transition-all" />
                 </div>
               </div>
             </motion.div>

@@ -41,7 +41,7 @@ export default function NotePage() {
   return (
     <main className="min-h-screen bg-[#0a0a0a] text-neutral-300 py-24 px-6">
       <div className="container mx-auto max-w-3xl">
-        <Link href="/" className="flex items-center gap-2 text-emerald-400 mb-12 hover:underline">
+        <Link href="/" className="flex items-center gap-2 text-amber-400 mb-12 hover:underline">
           <ArrowLeft size={18} /> Voltar ao portfólio
         </Link>
         

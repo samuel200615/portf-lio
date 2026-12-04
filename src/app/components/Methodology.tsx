@@ -8,7 +8,7 @@ const steps = [
     number: "01",
     title: "Descoberta & Métricas",
     description: "Análise profunda do problema e definição de viabilidade. Aqui, utilizo cálculos de ROI e VPL para garantir que o software faça sentido financeiro antes da primeira linha de código.",
-    icon: <Search className="text-emerald-400" size={24} />,
+    icon: <Search className="text-amber-400" size={24} />,
   },
   {
     number: "02",
@@ -37,7 +37,7 @@ export default function Methodology() {
         <h2 className="text-3xl md:text-4xl font-bold text-neutral-200 mb-4">
           Meu Processo de Trabalho
         </h2>
-        <p className="text-neutral-400 text-lg max-w-2xl">
+        <p className="text-neutral-300 text-lg max-w-2xl">
           Uma abordagem de engenharia focada em previsibilidade, qualidade técnica e retorno sobre o investimento.
         </p>
       </div>
@@ -50,10 +50,10 @@ export default function Methodology() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
-            className="relative p-8 rounded-3xl bg-white/5 border border-white/10 overflow-hidden group hover:border-emerald-500/30 transition-colors"
+            className="relative p-8 rounded-3xl bg-white/5 border border-white/10 overflow-hidden group hover:border-amber-500/30 transition-colors"
           >
             {/* Número em destaque ao fundo */}
-            <span className="absolute -right-4 -bottom-4 text-8xl font-bold text-white/5 select-none group-hover:text-emerald-500/10 transition-colors">
+            <span className="absolute -right-4 -bottom-4 text-8xl font-bold text-white/5 select-none group-hover:text-amber-500/10 transition-colors">
               {step.number}
             </span>
 
@@ -64,7 +64,7 @@ export default function Methodology() {
               <h3 className="text-xl font-bold text-neutral-200 mb-3">
                 {step.title}
               </h3>
-              <p className="text-neutral-400 text-sm leading-relaxed text-justify">
+              <p className="text-neutral-100 text-sm leading-relaxed text-justify">
                 {step.description}
               </p>
             </div>

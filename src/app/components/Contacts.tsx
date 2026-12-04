@@ -17,7 +17,7 @@ export default function Contact() {
         <h2 className="text-4xl md:text-5xl font-bold text-neutral-200 mb-6">
           Vamos construir algo?
         </h2>
-        <p className="text-neutral-400 text-lg max-w-xl">
+        <p className="text-neutral-100 text-lg max-w-xl">
           Seja para discutir o desenvolvimento de um novo produto SaaS, a arquitetura de uma plataforma ou uma nova oportunidade, minha caixa de entrada está aberta.
         </p>
       </motion.div>
@@ -28,7 +28,7 @@ export default function Contact() {
           href="mailto:samuelbarros200615@gmail.com"
           className="group flex items-center gap-6 p-6 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors"
         >
-          <div className="p-4 rounded-full bg-emerald-500/10 text-emerald-400 group-hover:scale-110 transition-transform">
+          <div className="p-4 rounded-full bg-amber-500/10 text-amber-400 group-hover:scale-110 transition-transform">
             <Mail size={28} />
           </div>
           <div>
@@ -54,7 +54,7 @@ export default function Contact() {
         <p>© 2026. Desenvolvido com Next.js.</p>
         <div className="flex items-center gap-4 mt-4 md:mt-0">
           
-          <Link href="https://linkedin.com/in/seulinkedin" target="_blank" className="hover:text-emerald-400 transition-colors">
+          <Link href="https://linkedin.com/in/seulinkedin" target="_blank" className="hover:text-amber-400 transition-colors">
             LinkedIn
           </Link>
         </div>
